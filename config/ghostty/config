@@ -1,0 +1,7 @@
+theme = catppuccin-mocha
+font-family = JetBrains Mono
+font-size = 14
+working-directory = home
+
+# auto-attach to a persistent tmux session on every new window
+command = /opt/homebrew/bin/tmux new-session -A -s main
