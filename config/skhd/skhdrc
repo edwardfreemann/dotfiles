@@ -1,0 +1,14 @@
+# skhd — global hotkeys (symlinked from ~/dotfiles to ~/.config/skhd/skhdrc)
+# Reload after editing:  skhd --reload
+#
+# cmd + ctrl - y : open a yolo session — Claude with --dangerously-skip-permissions —
+#                  in a new Ghostty window.
+#
+# Notes:
+#   - Calls the `claude` shell FUNCTION directly, not the `yolo` alias, because zsh does
+#     not expand aliases inside `zsh -c`. The function injects the same profile context
+#     the alias would, so this is identical to typing `yolo`.
+#   - `-i` makes zsh source ~/.zshrc so the claude function exists.
+#   - Ghostty shows a one-time "Allow Ghostty to Execute" confirm on every -e launch.
+#     That prompt is a security feature and cannot be disabled — just press Enter.
+cmd + ctrl - y : open -na Ghostty --args -e zsh -ic 'claude --dangerously-skip-permissions'
