@@ -1,7 +1,41 @@
-theme = catppuccin-mocha
-font-family = JetBrains Mono
-font-size = 14
+# ~/.config/ghostty/config  (symlinked from ~/dotfiles)
+# Star Wars theme — opening-crawl amber on space-black, lightsaber accents.
+# Reload after editing: Cmd+Shift+, (or quit and reopen Ghostty).
+
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 13
+
 working-directory = home
 
-# auto-attach to a persistent tmux session on every new window
-command = /opt/homebrew/bin/tmux new-session -A -s main
+window-padding-x = 10
+window-padding-y = 10
+
+# Optional transparency (1 = solid, lower = see-through)
+background-opacity = 1
+
+background = #0B0B12
+foreground = #FFE81F
+
+cursor-color = #3DA9FF
+cursor-text = #0B0B12
+
+selection-background = #1C3A5E
+selection-foreground = #FFE81F
+
+# ANSI palette — lightsaber + console colors
+palette = 0=#1B1B22
+palette = 1=#FF2B2B
+palette = 2=#3DFF6E
+palette = 3=#FFE81F
+palette = 4=#2D9CFF
+palette = 5=#A35BFF
+palette = 6=#4FE3E3
+palette = 7=#D8D8C8
+palette = 8=#3A3A44
+palette = 9=#FF5555
+palette = 10=#6BFF95
+palette = 11=#FFF06B
+palette = 12=#5BB8FF
+palette = 13=#BD86FF
+palette = 14=#7BF0F0
+palette = 15=#FFFFFF

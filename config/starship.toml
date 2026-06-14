@@ -1,94 +1,77 @@
-# Catppuccin Mocha palette
-palette = "catppuccin_mocha"
+# Starship prompt — Star Wars theme (opening-crawl amber + lightsaber accents).
+# Same powerline layout; palette is the only thing that changes the look.
+palette = "star_wars"
 
 format = """
-[](blue)\
+[](crawl)\
 $directory\
-[](fg:blue bg:lavender)\
+[](fg:crawl bg:saber_blue)\
 $git_branch\
 $git_status\
-[](fg:lavender bg:surface0)\
+[](fg:saber_blue bg:console)\
 $nodejs\
 $python\
 $golang\
 $rust\
-[](surface0)\
+[](console)\
 $fill\
 $cmd_duration\
 $line_break\
 $character"""
 
 [directory]
-style = "fg:base bg:blue bold"
+style = "fg:space bg:crawl bold"
 format = "[ $path ]($style)"
 truncation_length = 0
 truncate_to_repo = false
 
 [git_branch]
 symbol = " "
-style = "fg:base bg:lavender"
+style = "fg:space bg:saber_blue"
 format = "[ $symbol $branch ]($style)"
 
 [git_status]
-style = "fg:base bg:lavender"
+style = "fg:space bg:saber_blue"
 format = "[$all_status$ahead_behind ]($style)"
 
 [nodejs]
 symbol = " "
-style = "fg:text bg:surface0"
+style = "fg:crawl bg:console"
 format = "[ $symbol ($version) ]($style)"
 
 [python]
 symbol = " "
-style = "fg:text bg:surface0"
+style = "fg:crawl bg:console"
 format = "[ $symbol ($version) ]($style)"
 
 [golang]
 symbol = " "
-style = "fg:text bg:surface0"
+style = "fg:crawl bg:console"
 format = "[ $symbol ($version) ]($style)"
 
 [rust]
 symbol = " "
-style = "fg:text bg:surface0"
+style = "fg:crawl bg:console"
 format = "[ $symbol ($version) ]($style)"
 
 [cmd_duration]
 min_time = 500
-style = "fg:subtext0"
+style = "fg:dim_gold"
 format = "[ took $duration]($style)"
 
 [fill]
 symbol = " "
 
 [character]
-success_symbol = "[❯](green)"
-error_symbol = "[❯](red)"
+success_symbol = "[❯](saber_green)"
+error_symbol = "[❯](saber_red)"
 
-[palettes.catppuccin_mocha]
-rosewater = "#f5e0dc"
-flamingo = "#f2cdcd"
-pink = "#f5c2e7"
-mauve = "#cba6f7"
-red = "#f38ba8"
-maroon = "#eba0ac"
-peach = "#fab387"
-yellow = "#f9e2af"
-green = "#a6e3a1"
-teal = "#94e2d5"
-sky = "#89dceb"
-sapphire = "#74c7ec"
-blue = "#89b4fa"
-lavender = "#b4befe"
-text = "#cdd6f4"
-subtext1 = "#bac2de"
-subtext0 = "#a6adc8"
-overlay2 = "#9399b2"
-overlay1 = "#7f849c"
-overlay0 = "#6c7086"
-surface2 = "#585b70"
-surface1 = "#45475a"
-surface0 = "#313244"
-base = "#1e1e2e"
-mantle = "#181825"
-crust = "#11111b"
+# Star Wars palette
+[palettes.star_wars]
+space       = "#0B0B12"  # space-black — text sitting on bright segments
+console     = "#2A2A33"  # imperial console grey — language-version segment bg
+crawl       = "#FFE81F"  # opening-crawl amber — directory segment + text
+saber_blue  = "#2D9CFF"  # blue lightsaber — git segment background
+saber_green = "#3DFF6E"  # green lightsaber — success prompt arrow
+saber_red   = "#FF2B2B"  # Sith red lightsaber — error prompt arrow
+dim_gold    = "#8A7B3F"  # muted amber — cmd_duration
